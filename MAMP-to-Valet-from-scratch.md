@@ -1,5 +1,3 @@
-# MAMP to Valet from scratch
-
 ## One-time Setup/Configuration
 
 #### Install Composer
